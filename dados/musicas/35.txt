@@ -1,10 +1,10 @@
 Índice: 35
 Título: Sim, eu quero
-Rótulos: Tempo Pascal; Vigília Pascal; Tríduo Pascal
+Rótulos: Batismo; Tempo Pascal; Tríduo Pascal; Vigília Pascal
 Compositores: Pe. José Henrique Weber, SVD
 Letristas: 
 Musicistas: 
-YouTube: https://youtu.be/rlgXIZlrekU
+YouTube: https://www.youtube.com/watch?v=rlgXIZlrekU
 Partitura: 
 CifraClub: 
 Tonalidade: 
@@ -12,9 +12,8 @@ Tonalidade:
 **Sim, eu quero
 que a luz de Deus, que um dia em mim brilhou,
 jamais se esconda
-e não se apague em mim o seu fulgor.**
-
-**Sim, eu quero
+e não se apague em mim o seu fulgor.
+Sim, eu quero
 que o meu Amor ajude o meu irmão
 a caminhar guiado por tua mão.
 Em tua lei, em tua luz, Senhor!**
