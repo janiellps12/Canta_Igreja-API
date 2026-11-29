@@ -121,6 +121,7 @@ class Rotulos:
     }
 
     outros = {
+        'Espírito Santo',
         'Ceb’s e Animação',
         'Bíblia',
         'Padroeiros',
