@@ -2,72 +2,72 @@ Formato: cantos-cifra-v1
 Índice: 1891
 Tom original: Cm
 
-[b][i]  Cm                             A#[/i][/b]
-[b][i]Como o sol nasce da aurora  De Maria[/i][/b]
-[b][i] Ab7 Cm[/i][/b]
-[b][i]nascerá[/i][/b]
-[b][i]                    Fm        A#[/i][/b]
-[b][i]Aquele que a terra seca em jardim[/i][/b]
-[b][i]           D#[/i][/b]
-[b][i]converterá[/i][/b]
-[b][i]    Fm7                       G7[/i][/b]
-[b][i]Ó Belém abre teus braços ao Pastor[/i][/b]
-[b][i]          Cm[/i][/b]
-[b][i]que a ti virá[/i][/b]
+[b][i]Cm                      [/i][/b]
+[b][i]Como o sol nasce da aurora[/i][/b]
+[b][i]   A#     Ab7 Cm[/i][/b]
+[b][i]De Maria nascerá[/i][/b]
+[b][i]                    Fm  [/i][/b]
+[b][i]Aquele que a terra seca [/i][/b]
+[b][i]       A#         D#[/i][/b]
+[b][i]em jardim converterá[/i][/b]
+[b][i]    Fm7                 [/i][/b]
+[b][i]Ó Belém abre teus braços [/i][/b]
+[b][i]       G7            Cm[/i][/b]
+[b][i]ao Pastor que a ti virá[/i][/b]
 
-[b]                 Fm7         G7[/b]
-[b]Emanuel, Deus conosco  Vem ao nosso[/b]
-[b]       Cm[/b]
-[b]mundo, vem[/b]
+[b]                 Fm7  [/b]
+[b]Emanuel, Deus conosco  [/b]
+[b]       G7           Cm[/b]
+[b]Vem ao nosso mundo, vem[/b]
 
-   Fm                   Cm    Fm7
-1- Ouve, ó Pastor do teu povo  Vem
-                 Cm
-do alto céu onde está
+   Fm                    Cm    
+1- Ouve, ó Pastor do teu povo
+Fm7                    Cm
+Vem do alto céu onde está
 
-[b]                Fm7           G7[/b]
-[b]Emanuel, Deus conosco  Vem ao nosso[/b]
-[b]       Cm[/b]
-[b]mundo, vem[/b]
+[b]                 Fm7  [/b]
+[b]Emanuel, Deus conosco  [/b]
+[b]       G7           Cm[/b]
+[b]Vem ao nosso mundo, vem[/b]
 
-   Fm                 Cm   Fm7
-2- Vem, teu rebanho salvar  Mostra
-              Cm
-o amor que lhe tens
+   Fm                  Cm 
+2- Vem, teu rebanho salvar  
+Fm7                   Cm
+Mostra o amor que lhe tens
 
-[b]                Fm7           G7[/b]
-[b]Emanuel, Deus conosco  Vem ao nosso[/b]
-[b]       Cm[/b]
-[b]mundo, vem[/b]
+[b]                 Fm7  [/b]
+[b]Emanuel, Deus conosco  [/b]
+[b]       G7           Cm[/b]
+[b]Vem ao nosso mundo, vem[/b]
 
-   Fm                   Cm     Fm7
-3- Salva e protege esta vinha  Foi
-                  Cm
-tua mão que a plantou
+   Fm                   Cm 
+3- Salva e protege esta vinha
+Fm7                   Cm
+Foi tua mão que a plantou
 
-[b]                Fm7           G7[/b]
-[b]Emanuel, Deus conosco  Vem ao nosso[/b]
-[b]       Cm[/b]
-[b]mundo, vem[/b]
+[b]                 Fm7  [/b]
+[b]Emanuel, Deus conosco  [/b]
+[b]       G7           Cm[/b]
+[b]Vem ao nosso mundo, vem[/b]
 
-[b][i] Cm[/i][/b]
-[b][i]Como o sol nasce da aurora  De[/i][/b]
-[b][i]A# Ab Cm[/i][/b]
-[b][i]Maria nascerá[/i][/b]
-[b][i]                   Fm7[/i][/b]
-[b][i]Aquele que a terra seca/Em jardim[/i][/b]
-[b][i]G7      Cm[/i][/b]
-[b][i]converterá[/i][/b]
-[b][i]     Fm7                     Gm[/i][/b]
-[b][i]Ó Belém abre teus braços ao Pastor[/i][/b]
-[b][i]           Cm[/i][/b]
-[b][i]que a ti virá[/i][/b]
-[b][i]
-[/i][/b][b]                Fm7           G7[/b]
-[b]Emanuel, Deus conosco  Vem ao nosso[/b]
-[b]       Cm[/b]
-[b]mundo, vem[/b]
-[b]     C#m      Gbm7            Ab7[/b]
-[b]Emanuel, Deus conosco  Vem ao nosso[/b]
-[b]        C#m[/b]
-[b]mundo, vem[/b]
+[b][i]  Cm                      [/i][/b]
+[b][i]Como o sol nasce da aurora[/i][/b]
+[b][i]   A#     Ab7 Cm[/i][/b]
+[b][i]De Maria nascerá[/i][/b]
+[b][i]                    Fm  [/i][/b]
+[b][i]Aquele que a terra seca [/i][/b]
+[b][i]       A#         D#[/i][/b]
+[b][i]em jardim converterá[/i][/b]
+[b][i]    Fm7                 [/i][/b]
+[b][i]Ó Belém abre teus braços [/i][/b]
+[b][i]       G7            Cm[/i][/b]
+[b][i]ao Pastor que a ti virá[/i][/b]
+
+[b]                 Fm7  [/b]
+[b]Emanuel, Deus conosco  [/b]
+[b]       G7           Cm[/b]
+[b]Vem ao nosso mundo, vem[/b]
+[b]     C#m      Gbm7     [/b]
+[b]Emanuel, Deus conosco[/b]
+[b]       Ab7          C#m[/b]
+[b]Vem ao nosso mundo, vem[/b]
