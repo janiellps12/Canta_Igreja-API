@@ -1,53 +1,50 @@
 Formato: cantos-cifra-v1
 Índice: 4077
-Tom original: E
+Tom original: A
 
-E                 B7
+A                 E7
 ​Povo do pão repartido
-C#m              G#m
+F#m              C#m
 ​Povo do pão partilhado
-A             E
+D             A
 ​Povo da Eucaristia
-F#m               B
+Bm                E
 ​Corpo de Cristo imolado
-F#m               B
+D                E
 ​É pão dos anjos
-G#m           C#m
+C#m           F#m
 ​É pão de cada dia
-         F#m   B7            E  E7
+         Bm    E7            A  A7
 ​Nos daí hoje Jesus na Eucaristia
-
-[b]A     B7   G#m  C#m[/b]
-[b]​Re...eina, re..eina,[/b]
-[b] F#m    B             E  E7[/b]
-[b]reina Jesus, neste altar[/b]
-[b]A     B7   G#m  C#m[/b]
-[b]Re...eina, re..eina,[/b]
-[b] F#m    B             E  B7[/b]
-[b]no meu coração vem reinar[/b]
-
-E                 B7
+D     E7   C#m  F#m
+​Re...eina, re..eina,
+ Bm     E             A  A7
+reina Jesus, neste altar
+D     E7   C#m  F#m
+Re...eina, re..eina,
+ Bm     E             A  E7
+no meu coração vem reinar
+A                 E7
 Povo da mesa sagrada,
-C#m              G#m
+F#m              C#m
 povo que segue Jesus,
-A             E
+D             A
 povo da Eucaristia.
-F#m                B
+Bm                 E
 Grande Mistério de Luz.
- A          B
+ D          E
 É o Pão da Palavra
-   G#m           C#m
+   C#m           F#m
 que fala em nossa voz. Deus
-  F#m
+  Bm
 conosco:
-  B               E   E7
+  E               A   A7
 Jesus no meio de nós!
-
-[b]A     B7   G#m  C#m[/b]
-[b]​Re...eina, re..eina,[/b]
-[b] F#m    B             E  E7[/b]
-[b]reina Jesus, neste altar[/b]
-[b]A     B7   G#m  C#m[/b]
-[b]Re...eina, re..eina,[/b]
-[b] F#m    B             E  B7[/b]
-[b]no meu coração vem reinar[/b]
+D     E7   C#m  F#m
+​Re...eina, re..eina,
+ Bm     E             A  A7
+reina Jesus, neste altar
+D     E7   C#m  F#m
+Re...eina, re..eina,
+ Bm     E             A  E7
+no meu coração vem reinar

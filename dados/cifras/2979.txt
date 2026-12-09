@@ -2,14 +2,10 @@ Formato: cantos-cifra-v1
 Índice: 2979
 Tom original: Am
 
-   Am      E7
-1. Bendito sejas
-Am  Dm     E7
-Ó   Rei da glória
-C       Dm
-Ressuscitado
-G           C
-Senhor da Igreja
+   Am      E7    Am  F      E7
+1. Bendito sejas. Ó  Rei da glória
+C       Dm    G           C
+Ressuscitado, Senhor da Igreja
 Am      Dm       D#º    Am/E E7  Am
 Aqui trazemos as nossas ofer_er_tas
 
@@ -22,24 +18,16 @@ A           D D/F#
 [b]A/E      E7     Am[/b]
 [b]Seja pra Ti, ó Senhor[/b]
 
-   Am          E7
-2. Vidas se encontram
-Am   Dm     E7
-No altar de Deus
-C        Dm7
-Gente se doa
-G7          C
-Dom que se imola
+   Am          E7      Am   F      E7
+2. Vidas se encontram. No altar de Deus
+C        Dm7  G7          C
+Gente se doa. Dom que se imola
 Am      Dm       D#º     Am/E E7 Am
 Aqui trazemos as nossas ofer__er_tas
 
-   Am        E7
-3. Irmãos da terra
-Am F       E7
-Ir_mãos do céu
-C          Dm7
-Juntos cantemos
-G7          C
-Glória ao Senhor
+   Am        E7     Am F       E7
+3. Irmãos da terra. Ir_mãos do céu
+C          Dm7   G7          C
+Juntos cantemos. Glória ao Senhor
 Am      Dm       D#º     Am/E E7 Am
 Aqui trazemos as nossas ofer__er_tas
