@@ -1,36 +1,58 @@
 Formato: cantos-cifra-v1
 Índice: 462
-Tom original: A
+Tom original: D
 
-   A                                                   E7
-O povo te chama de Nossa Senhora por causa de Nosso Senhor
-   D                                E                         A
-O povo te chama de mãe e rainha porque Jesus Cristo é o Rei do Céu
-   A                                A7               D
-E por não te ver como desejaria, te vê com os olhos da fé
-                           A                                 E7
-Por isso ele coroa a tua imagem, Maria, por seres a mãe de Jesus
-       A             E7       A A7
-Por seres a mãe de Jesus de Nazaré
+ D
+​O povo te chama de Nossa Senhora por
+                   A7
+causa de Nosso Senhor
+    G
+​O povo te chama de mãe e rainha
+A                         D     A
+porque Jesus Cristo é o Rei do Céu
+    D
+​E por não te ver como desejaria, te
+D7               G
+vê com os olhos da fé
+                            D
+​Por isso ele coroa a tua imagem,
+                              A7
+Maria, por seres a mãe de Jesus
+        D             A7       D D7
+​Por seres a mãe de Jesus de Nazaré
 
-[b]          D                                 A          F#m[/b]
-[b]Como é bonita uma religião que se lembra da mãe de Jesus[/b]
-[b]        Bm   E7          A7[/b]
-[b]Mais bonito é saber quem tu és[/b]
-[b]        D                                           A           F#m[/b]
-[b]Não és deusa, não és mais que Deus, mas depois de Jesus, o Senhor[/b]
-[b]      Bm      E7      A[/b]
-[b]Neste mundo ninguém foi maior[/b]
+[b]           G[/b]
+[b]​Como é bonita uma religião que se[/b]
+[b]            D          Bm[/b]
+[b]lembra da mãe de Jesus[/b]
+[b]         Em   A7          D7[/b]
+[b]​Mais bonito é saber quem tu és[/b]
+[b]         G[/b]
+[b]​Não és deusa, não és mais que Deus,[/b]
+[b]                  D           Bm[/b]
+[b]mas depois de Jesus, o Senhor[/b]
+[b]       Em      A7      D[/b]
+[b]​Neste mundo ninguém foi maior[/b]
 
-A                                                    E7
-Aquele que lê a Palavra Divina por causa de Nosso Senhor
-    D                                      E
-Já sabe que o Livro de Deus nos ensina que só Jesus Cristo é o
-          A
-Intercessor
-   A                                   A7              D
-Porém, se podemos orar pelos outros, a mãe de Jesus pode mais
-                         A                                  E7
-Por isso te pedimos em prece, ó Maria, que leves o povo a Jesus
-     A            E7           A  A7
-Porque de levar a Jesus entendes mais
+ D
+​Aquele que lê a Palavra Divina por
+                     A7
+causa de Nosso Senhor
+     G
+​Já sabe que o Livro de Deus nos
+       A
+ensina que só Jesus Cristo é o
+   D      A
+​ Intercessor
+    D
+​Porém, se podemos orar pelos outros,
+   D7                G
+a mãe de Jesus pode mais
+                          D
+​Por isso te pedimos em prece, ó
+                           A7
+Maria, que leves o povo a Jesus
+      D            A7           
+​Porque de levar a Jesus entendes
+   D    D7
+mais
