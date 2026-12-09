@@ -1,3 +1,4 @@
+from catalog_removals import removed_song_ids, filtered_indices, filtered_suggestions
 import argparse
 import glob
 import json
@@ -50,7 +51,7 @@ def gerar_resumo(itens: list) -> str:
     total = len(nao_ignorados)
 
     if total == 0:
-        raise Exception(f"Repertório sem músicas (itens ignorados: {len(itens)})")
+        return ''
 
     titulos = []
     for item in nao_ignorados:
@@ -73,6 +74,7 @@ caminho_obras = Path('dados/obras/')
 destino_obras = Path('api/public/biblioteca/obras/')
 
 arquivos_obra = os.listdir(caminho_obras)
+removidas_catalogo = removed_song_ids()
 
 
 # =========================
@@ -161,6 +163,7 @@ for nome_arquivo in arquivos_obra:
 
     for livro in tqdm(livros, desc=f'{informacoes["titulo"]} - Livros'):
         edicao_livro, indices_livro, secoes = parse_livro(pasta_obra / livro)
+        indices_livro = filtered_indices(indices_livro, removidas_catalogo)
 
         if edicao_livro.id_edicao_livro in edicoes_todas_obras:
             raise Exception(f"id_edicao_livro duplicado entre obras: {edicao_livro.id_edicao_livro}")
@@ -181,7 +184,7 @@ for nome_arquivo in arquivos_obra:
         raise e
 
     # Incluir músicas presentes em informacoes.yml
-    musicas_elegiveis = musicas_elegiveis.union(informacoes['musicas'])
+    musicas_elegiveis = musicas_elegiveis.union(informacoes['musicas']) - removidas_catalogo
     todas_musicas_elegiveis |= musicas_elegiveis
     indices_todas_obras.update(indices)
     edicoes_todas_obras.update(edicoes_livro)
@@ -301,6 +304,10 @@ for arquivo_json in sorted(glob.glob(str(destino_repertorios / '**' / '*.json'),
 
     with open(arquivo_json, 'r', encoding='utf-8') as f:
         entradas = json.load(f)
+    if removidas_catalogo:
+        entradas = filtered_suggestions(entradas, removidas_catalogo)
+        with open(arquivo_json, 'w', encoding='utf-8') as f:
+            json.dump(entradas, f, ensure_ascii=False, indent=2)
 
     for entrada in entradas:
         metadata = entrada.get('metadata', {})
