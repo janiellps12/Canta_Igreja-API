@@ -1,44 +1,19 @@
 Formato: cantos-cifra-v1
 Índice: 4335
-Tom original: Em
+Tom original: Gm
 
-[Verso]
-Em D       Em
-Aleluia, aleluia!
-    D        Em
-Aleluia, aleluia!
-1º Domingo
-        Am     G    Am
-Vem mostrar-nos, ó Senhor!
-      C    D   Em
-Tua grande compaixão
-Am  Em B7 Em
-Dá-nos tua salvação
-2º Domingo
-        Am      G    Am
-Voz que clama no deserto
-        C    D   Em
-"Preparai-lhe um caminho
- Am    Em   B7 Em
-Uma estrada ao Senhor!"
-3º Domingo
-        Am      G    Am
-O Espírito consagrou-me
-      C    D   Em
-E mandou-me anunciar
- Am    Em   B7 Em
-Boa nova para os pobres!
-4º Domingo
-    Am      G    Am
-Uma virgem conceberá
-        C    D   Em
-E um filho nos dará
- Am    Em  B7 Em
-Deus conosco, Emanuel
-4º Domingo
-   Am      G    Am
-Eis a serva do Senhor
-        C    D   Em
-Que em mim venha se cumprir
- Am    Em   B7 Em
-Tudo quanto me disseste
+[b] Gm  F      Gm       Dm      Gm[/b]
+[b]Aleluia, aleluia aleluia, aleluia![/b]
+
+        Cm    Bb   Cm
+​Voz que clama no deserto
+         Bb        Cm
+voz que clama no deserto
+            Dm   Gm 
+​Preparai-lhe o caminho
+     Cm     Dm  Gm 
+preparai-lhe o caminho
+Cm    Gm    Dm   Gm  
+​Uma estrada ao Senhor
+Cm    Gm    Dm   Gm
+uma estrada ao Senhor

@@ -1,16 +1,19 @@
 Índice: 115
 Título: Senhor, tende piedade
-Rótulos: 
+Rótulos: Advento; Ato Penitencial
 Compositores: 
 Letristas: 
 Musicistas: 
 YouTube: 
 Partitura: 
 CifraClub: 
-Tonalidade: 
+Tonalidade: Em
 
-- :Senhor, tende piedade:
+- Senhor, tende piedade:
+   Senhor, tende piedade!
 
-- :Cristo, tende piedade: 
+- Cristo, tende piedade:
+   Cristo, tende piedade!
 
-- :Senhor, tende piedade:
+- Senhor, tende piedade:
+   Senhor, tende piedade!
