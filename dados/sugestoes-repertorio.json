@@ -906,6 +906,105 @@
       "createdAt": "2026-11-18T22:24:17.097Z",
       "updatedAt": "2026-12-11T16:18:13.720Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "Batismo do Senhor",
+      "date": "2027-01-10",
+      "year": "B",
+      "season": "Tempo do Natal",
+      "liturgicalColor": "white",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "2930",
+          "moment": "Entrada",
+          "tone": "E"
+        },
+        {
+          "songId": "3768",
+          "moment": "Entrada",
+          "tone": "Cm"
+        },
+        {
+          "songId": "3529",
+          "moment": "Aspersão",
+          "tone": "Dm"
+        },
+        {
+          "songId": "4003",
+          "moment": "Aspersão",
+          "tone": "Bm"
+        },
+        {
+          "songId": "2856",
+          "moment": "Aspersão",
+          "tone": ""
+        },
+        {
+          "songId": "4004",
+          "moment": "Salmo Responsorial",
+          "tone": "C"
+        },
+        {
+          "songId": "2927",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "A"
+        },
+        {
+          "songId": "2931",
+          "moment": "Coleta Fraterna",
+          "tone": "C"
+        },
+        {
+          "songId": "3949",
+          "moment": "Coleta Fraterna",
+          "tone": ""
+        },
+        {
+          "songId": "636",
+          "moment": "Coleta Fraterna",
+          "tone": "E"
+        },
+        {
+          "songId": "261",
+          "moment": "Oferendas",
+          "tone": "Dm"
+        },
+        {
+          "songId": "2932",
+          "moment": "Comunhão",
+          "tone": "E"
+        },
+        {
+          "songId": "3782",
+          "moment": "Comunhão",
+          "tone": "C"
+        },
+        {
+          "songId": "3376",
+          "moment": "Final",
+          "tone": "D"
+        },
+        {
+          "songId": "4005",
+          "moment": "Final",
+          "tone": "D"
+        },
+        {
+          "songId": "3769",
+          "moment": "Final",
+          "tone": "D"
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "0933bb2f-6bc7-4ae0-b56c-a2ff50a43d8f",
+      "revision": "469313ef-90c9-4763-89dd-f2f152aaa667",
+      "createdAt": "2026-12-11T18:11:47.637Z",
+      "updatedAt": "2026-12-11T18:11:47.637Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
 }
