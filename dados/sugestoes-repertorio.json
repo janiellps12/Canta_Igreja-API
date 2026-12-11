@@ -406,94 +406,6 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
-      "name": "Missa de Exéquias",
-      "date": "",
-      "year": "",
-      "season": "",
-      "liturgicalColor": "",
-      "status": "published",
-      "items": [
-        {
-          "songId": "72",
-          "moment": "Entrada",
-          "tone": "E"
-        },
-        {
-          "songId": "4132",
-          "moment": "Entrada",
-          "tone": ""
-        },
-        {
-          "songId": "4133",
-          "moment": "Entrada",
-          "tone": ""
-        },
-        {
-          "songId": "1290",
-          "moment": "Ato Penitencial",
-          "tone": "C"
-        },
-        {
-          "songId": "4029",
-          "moment": "Ato Penitencial",
-          "tone": ""
-        },
-        {
-          "songId": "4059",
-          "moment": "Oferendas",
-          "tone": "E"
-        },
-        {
-          "songId": "4277",
-          "moment": "Santo",
-          "tone": "Dm"
-        },
-        {
-          "songId": "643",
-          "moment": "Santo",
-          "tone": ""
-        },
-        {
-          "songId": "4081",
-          "moment": "Comunhão",
-          "tone": "C"
-        },
-        {
-          "songId": "4134",
-          "moment": "Comunhão",
-          "tone": ""
-        },
-        {
-          "songId": "4137",
-          "moment": "Pós Comunhão",
-          "tone": "D"
-        },
-        {
-          "songId": "4136",
-          "moment": "Pós Comunhão",
-          "tone": ""
-        },
-        {
-          "songId": "215",
-          "moment": "Final",
-          "tone": "D"
-        },
-        {
-          "songId": "831",
-          "moment": "Final",
-          "tone": "F"
-        }
-      ],
-      "sources": [
-        "Cantos das Comunidades"
-      ],
-      "id": "3c4ebb70-ab25-4267-8a10-5317c40ffeee",
-      "revision": "3c2b0a30-0746-4dd4-92e8-78d7201a2ecb",
-      "createdAt": "2026-11-18T22:45:38.812Z",
-      "updatedAt": "2026-11-18T22:45:38.812Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
       "name": "33º Domingo do Tempo Comum",
       "date": "2026-11-15",
       "year": "A",
@@ -857,6 +769,182 @@
       "createdAt": "2026-11-18T22:27:47.805Z",
       "updatedAt": "2026-12-08T01:31:59.553Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "Missa de Exéquias",
+      "date": "",
+      "year": "",
+      "season": "",
+      "liturgicalColor": "",
+      "status": "published",
+      "items": [
+        {
+          "songId": "72",
+          "moment": "Entrada",
+          "tone": "E"
+        },
+        {
+          "songId": "4132",
+          "moment": "Entrada",
+          "tone": ""
+        },
+        {
+          "songId": "4133",
+          "moment": "Entrada",
+          "tone": ""
+        },
+        {
+          "songId": "1290",
+          "moment": "Ato Penitencial",
+          "tone": "C"
+        },
+        {
+          "songId": "4029",
+          "moment": "Ato Penitencial",
+          "tone": ""
+        },
+        {
+          "songId": "4059",
+          "moment": "Oferendas",
+          "tone": "E"
+        },
+        {
+          "songId": "4277",
+          "moment": "Santo",
+          "tone": "Dm"
+        },
+        {
+          "songId": "643",
+          "moment": "Santo",
+          "tone": ""
+        },
+        {
+          "songId": "4081",
+          "moment": "Comunhão",
+          "tone": "C"
+        },
+        {
+          "songId": "4134",
+          "moment": "Comunhão",
+          "tone": ""
+        },
+        {
+          "songId": "4137",
+          "moment": "Pós Comunhão",
+          "tone": "D"
+        },
+        {
+          "songId": "4136",
+          "moment": "Pós Comunhão",
+          "tone": ""
+        },
+        {
+          "songId": "215",
+          "moment": "Final",
+          "tone": "D"
+        },
+        {
+          "songId": "831",
+          "moment": "Final",
+          "tone": "F"
+        }
+      ],
+      "sources": [
+        "Cantos das Comunidades"
+      ],
+      "id": "3c4ebb70-ab25-4267-8a10-5317c40ffeee",
+      "revision": "9d6c6764-a0ef-4bca-a9b2-4c1a08c047eb",
+      "createdAt": "2026-11-18T22:45:38.812Z",
+      "updatedAt": "2026-12-11T12:11:13.986Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd",
+      "pendingDraft": {
+        "name": "Missa de Exéquias",
+        "date": "",
+        "year": "",
+        "season": "",
+        "liturgicalColor": "",
+        "status": "draft",
+        "items": [
+          {
+            "songId": "72",
+            "moment": "Entrada",
+            "tone": "E"
+          },
+          {
+            "songId": "4132",
+            "moment": "Entrada",
+            "tone": ""
+          },
+          {
+            "songId": "4133",
+            "moment": "Entrada",
+            "tone": ""
+          },
+          {
+            "songId": "1290",
+            "moment": "Ato Penitencial",
+            "tone": "C"
+          },
+          {
+            "songId": "4029",
+            "moment": "Ato Penitencial",
+            "tone": ""
+          },
+          {
+            "songId": "4059",
+            "moment": "Oferendas",
+            "tone": "E"
+          },
+          {
+            "songId": "630",
+            "moment": "Oferendas",
+            "tone": ""
+          },
+          {
+            "songId": "4277",
+            "moment": "Santo",
+            "tone": "Dm"
+          },
+          {
+            "songId": "643",
+            "moment": "Santo",
+            "tone": ""
+          },
+          {
+            "songId": "4081",
+            "moment": "Comunhão",
+            "tone": "C"
+          },
+          {
+            "songId": "4134",
+            "moment": "Comunhão",
+            "tone": ""
+          },
+          {
+            "songId": "4137",
+            "moment": "Pós Comunhão",
+            "tone": "D"
+          },
+          {
+            "songId": "4136",
+            "moment": "Pós Comunhão",
+            "tone": ""
+          },
+          {
+            "songId": "215",
+            "moment": "Final",
+            "tone": "D"
+          },
+          {
+            "songId": "831",
+            "moment": "Final",
+            "tone": "F"
+          }
+        ],
+        "sources": [
+          "Cantos das Comunidades"
+        ]
+      }
     }
   ]
 }
