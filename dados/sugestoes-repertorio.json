@@ -864,95 +864,6 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
-      "name": "2º Domingo do Tempo Comum",
-      "date": "2027-01-17",
-      "year": "B",
-      "season": "Tempo Comum",
-      "liturgicalColor": "green",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "4354",
-          "moment": "Refrão Meditativo",
-          "tone": "C"
-        },
-        {
-          "songId": "3004",
-          "moment": "Entrada",
-          "tone": "D"
-        },
-        {
-          "songId": "790",
-          "moment": "Entrada",
-          "tone": "D"
-        },
-        {
-          "songId": "3897",
-          "moment": "Salmo Responsorial",
-          "tone": ""
-        },
-        {
-          "songId": "4355",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "D"
-        },
-        {
-          "songId": "4356",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "G"
-        },
-        {
-          "songId": "3038",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "C"
-        },
-        {
-          "songId": "3797",
-          "moment": "Oferendas",
-          "tone": ""
-        },
-        {
-          "songId": "261",
-          "moment": "Oferendas",
-          "tone": "Dm"
-        },
-        {
-          "songId": "636",
-          "moment": "Coleta Fraterna",
-          "tone": "E"
-        },
-        {
-          "songId": "3950",
-          "moment": "Comunhão",
-          "tone": ""
-        },
-        {
-          "songId": "3078",
-          "moment": "Comunhão",
-          "tone": "G"
-        },
-        {
-          "songId": "3761",
-          "moment": "Final",
-          "tone": ""
-        },
-        {
-          "songId": "4357",
-          "moment": "Final",
-          "tone": "C"
-        }
-      ],
-      "sources": [
-        "Igreja em Oração, Edições CNBB",
-        "O Domingo, Paulus"
-      ],
-      "id": "129bd7c5-68f6-4f3c-8394-10945631a10d",
-      "revision": "a4773a96-7d4a-4b5a-aaf7-05fa618ca18a",
-      "createdAt": "2026-12-11T19:11:07.110Z",
-      "updatedAt": "2026-12-11T19:11:07.110Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
       "name": "Santa Maria, Mãe de Deus, Solenidade",
       "date": "2027-01-01",
       "year": "B",
@@ -1106,6 +1017,104 @@
       "revision": "106e75a2-42ae-4640-b75b-e0e0acc0ca52",
       "createdAt": "2026-12-11T18:11:47.637Z",
       "updatedAt": "2026-12-13T22:25:13.807Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "2º Domingo do Tempo Comum",
+      "date": "2027-01-17",
+      "year": "B",
+      "season": "Tempo Comum",
+      "liturgicalColor": "green",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "4354",
+          "moment": "Refrão Meditativo",
+          "tone": "C"
+        },
+        {
+          "songId": "3004",
+          "moment": "Entrada",
+          "tone": "D",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "790",
+          "moment": "Entrada",
+          "tone": "D"
+        },
+        {
+          "songId": "3897",
+          "moment": "Salmo Responsorial",
+          "tone": ""
+        },
+        {
+          "songId": "4355",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "D"
+        },
+        {
+          "songId": "4356",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "G"
+        },
+        {
+          "songId": "3038",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "C"
+        },
+        {
+          "songId": "3797",
+          "moment": "Oferendas",
+          "tone": ""
+        },
+        {
+          "songId": "261",
+          "moment": "Oferendas",
+          "tone": "Dm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "636",
+          "moment": "Coleta Fraterna",
+          "tone": "E"
+        },
+        {
+          "songId": "3950",
+          "moment": "Comunhão",
+          "tone": ""
+        },
+        {
+          "songId": "3078",
+          "moment": "Comunhão",
+          "tone": "G",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "3761",
+          "moment": "Final",
+          "tone": ""
+        },
+        {
+          "songId": "4357",
+          "moment": "Final",
+          "tone": "C"
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "129bd7c5-68f6-4f3c-8394-10945631a10d",
+      "revision": "59ed19eb-248e-4907-ab4b-f23f9e417262",
+      "createdAt": "2026-12-11T19:11:07.110Z",
+      "updatedAt": "2026-12-13T22:28:26.316Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
