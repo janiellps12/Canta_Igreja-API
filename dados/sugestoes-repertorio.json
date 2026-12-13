@@ -697,50 +697,6 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
-      "name": "Santa Maria, Mãe de Deus, Solenidade",
-      "date": "2027-01-01",
-      "year": "B",
-      "season": "Tempo do Natal",
-      "liturgicalColor": "white",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "3111",
-          "moment": "Entrada",
-          "tone": "E"
-        },
-        {
-          "songId": "3204",
-          "moment": "Entrada",
-          "tone": "C"
-        },
-        {
-          "songId": "4006",
-          "moment": "Entrada",
-          "tone": "D"
-        },
-        {
-          "songId": "3205",
-          "moment": "Oferendas",
-          "tone": "Dm"
-        },
-        {
-          "songId": "3188",
-          "moment": "Comunhão",
-          "tone": "Gm"
-        }
-      ],
-      "sources": [
-        "Igreja em Oração, Edições CNBB",
-        "O Domingo, Paulus"
-      ],
-      "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "8e7c4bf6-368d-40b5-a905-d71a2c19b6d7",
-      "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-11T16:16:47.483Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
       "name": "Missa de Exéquias",
       "date": "",
       "year": "",
@@ -1093,6 +1049,45 @@
       "revision": "06d7de9b-7d82-4f74-9078-21cd58bb0940",
       "createdAt": "2026-12-11T18:11:47.637Z",
       "updatedAt": "2026-12-13T17:50:26.892Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "Santa Maria, Mãe de Deus, Solenidade",
+      "date": "2027-01-01",
+      "year": "B",
+      "season": "Tempo do Natal",
+      "liturgicalColor": "white",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "3204",
+          "moment": "Entrada",
+          "tone": "C"
+        },
+        {
+          "songId": "4006",
+          "moment": "Entrada",
+          "tone": "D"
+        },
+        {
+          "songId": "3205",
+          "moment": "Oferendas",
+          "tone": "Dm"
+        },
+        {
+          "songId": "3188",
+          "moment": "Comunhão",
+          "tone": "Gm"
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
+      "revision": "dca5a669-ae0e-42df-a8c3-82128f30adc4",
+      "createdAt": "2026-12-11T16:14:38.601Z",
+      "updatedAt": "2026-12-13T17:54:39.945Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
