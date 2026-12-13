@@ -1064,7 +1064,7 @@
           "moment": "Entrada",
           "tone": "C",
           "sources": [
-            "Igreja em Oração, Edições CNBB"
+            "O Domingo, Paulus"
           ]
         },
         {
@@ -1072,7 +1072,7 @@
           "moment": "Entrada",
           "tone": "D",
           "sources": [
-            "Igreja em Oração, Edições CNBB"
+            "O Domingo, Paulus"
           ]
         },
         {
@@ -1097,9 +1097,9 @@
         "O Domingo, Paulus"
       ],
       "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "e5b71839-7b94-4a9e-b7b4-e9f0cc1f273b",
+      "revision": "5e07bdf3-2d92-486b-ba1b-de24f67d00c9",
       "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-13T22:19:21.326Z",
+      "updatedAt": "2026-12-13T22:23:04.612Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
