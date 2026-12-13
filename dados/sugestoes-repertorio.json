@@ -1062,22 +1062,34 @@
         {
           "songId": "3204",
           "moment": "Entrada",
-          "tone": "C"
+          "tone": "C",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
         },
         {
           "songId": "4006",
           "moment": "Entrada",
-          "tone": "D"
+          "tone": "D",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
         },
         {
           "songId": "3205",
           "moment": "Oferendas",
-          "tone": "Dm"
+          "tone": "Dm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
         },
         {
           "songId": "3188",
           "moment": "Comunhão",
-          "tone": "Gm"
+          "tone": "Gm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
         }
       ],
       "sources": [
@@ -1085,9 +1097,9 @@
         "O Domingo, Paulus"
       ],
       "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "dca5a669-ae0e-42df-a8c3-82128f30adc4",
+      "revision": "e5b71839-7b94-4a9e-b7b4-e9f0cc1f273b",
       "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-13T17:54:39.945Z",
+      "updatedAt": "2026-12-13T22:19:21.326Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
