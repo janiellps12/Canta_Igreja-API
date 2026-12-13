@@ -953,6 +953,57 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
+      "name": "Santa Maria, Mãe de Deus, Solenidade",
+      "date": "2027-01-01",
+      "year": "B",
+      "season": "Tempo do Natal",
+      "liturgicalColor": "white",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "3204",
+          "moment": "Entrada",
+          "tone": "C",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4006",
+          "moment": "Entrada",
+          "tone": "D",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3205",
+          "moment": "Oferendas",
+          "tone": "Dm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "3188",
+          "moment": "Comunhão",
+          "tone": "Gm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
+      "revision": "5e07bdf3-2d92-486b-ba1b-de24f67d00c9",
+      "createdAt": "2026-12-11T16:14:38.601Z",
+      "updatedAt": "2026-12-13T22:23:04.612Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
       "name": "Batismo do Senhor",
       "date": "2027-01-10",
       "year": "B",
@@ -1013,7 +1064,10 @@
         {
           "songId": "261",
           "moment": "Oferendas",
-          "tone": "Dm"
+          "tone": "Dm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
         },
         {
           "songId": "2932",
@@ -1028,7 +1082,10 @@
         {
           "songId": "4361",
           "moment": "Comunhão",
-          "tone": "F"
+          "tone": "F",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
         },
         {
           "songId": "3376",
@@ -1046,60 +1103,9 @@
         "O Domingo, Paulus"
       ],
       "id": "0933bb2f-6bc7-4ae0-b56c-a2ff50a43d8f",
-      "revision": "06d7de9b-7d82-4f74-9078-21cd58bb0940",
+      "revision": "106e75a2-42ae-4640-b75b-e0e0acc0ca52",
       "createdAt": "2026-12-11T18:11:47.637Z",
-      "updatedAt": "2026-12-13T17:50:26.892Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
-      "name": "Santa Maria, Mãe de Deus, Solenidade",
-      "date": "2027-01-01",
-      "year": "B",
-      "season": "Tempo do Natal",
-      "liturgicalColor": "white",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "3204",
-          "moment": "Entrada",
-          "tone": "C",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4006",
-          "moment": "Entrada",
-          "tone": "D",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3205",
-          "moment": "Oferendas",
-          "tone": "Dm",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        },
-        {
-          "songId": "3188",
-          "moment": "Comunhão",
-          "tone": "Gm",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        }
-      ],
-      "sources": [
-        "Igreja em Oração, Edições CNBB",
-        "O Domingo, Paulus"
-      ],
-      "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "5e07bdf3-2d92-486b-ba1b-de24f67d00c9",
-      "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-13T22:23:04.612Z",
+      "updatedAt": "2026-12-13T22:25:13.807Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
