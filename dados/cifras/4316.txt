@@ -1,126 +1,126 @@
 Formato: cantos-cifra-v1
 Índice: 4316
-Tom original: Cm
+Tom original: F#m
 
-[b]          Cm  Fm      Cm   Fm   Cm[/b]
+[b]          F#m Bm      F#m   Bm  F#m[/b]
 [b]​Dizei, gritai aos corações desanimados[/b]
-[b] Fm       Cm            G[/b]
+[b] Bm       F#m         C#[/b]
 [b]​Não tenham medo! criem coragem,[/b]
-[b]           Cm[/b]
+[b]           F#m[/b]
 [b]que Deus já vem![/b]
-[b]               Fm      Cm    Fm[/b]
+[b]               Bm      F#m   Bm[/b]
 [b]​Deus de vocês, ele vem vindo para[/b]
-[b]      Cm[/b]
+[b]   F#m[/b]
 [b]julgar[/b]
-[b]        A#              D#   Gm[/b]
+[b]       E                A    C#m[/b]
 [b]​Divino prêmio, consigo traz, vem[/b]
-[b]     Cm    G#  A#[/b]
+[b]     F#m D E[/b]
 [b]libertar![/b]
 
-    Cm     Gm  Cm        
+    F#m    C#m F#m       
 ​1. Louva, jerusalém, louva o
-   Gm      Cm
+    C#m    F#m
 senhor teu Deus
-             Gm  Cm  D#
+             C#m F#m A
 ​Tuas portas reforçou e os teus
-   F  Gm
+   B  C#m
 abençoou
- Cm   F       Cm  Fm         Gm
+ F#m  B       F#m Bm         C#m
 ​Te cumulou de paz e o pão do céu
-   Cm  A# Cm
+    F#m E F#m
 te traz
 
-[b]          Cm  Fm      Cm   Fm   Cm[/b]
+[b]          F#m Bm      F#m   Bm  F#m[/b]
 [b]​Dizei, gritai aos corações desanimados[/b]
-[b] Fm       Cm            G[/b]
+[b] Bm       F#m         C#[/b]
 [b]​Não tenham medo! criem coragem,[/b]
-[b]           Cm[/b]
+[b]           F#m[/b]
 [b]que Deus já vem![/b]
-[b]               Fm      Cm    Fm[/b]
+[b]               Bm      F#m   Bm[/b]
 [b]​Deus de vocês, ele vem vindo para[/b]
-[b]      Cm[/b]
+[b]   F#m[/b]
 [b]julgar[/b]
-[b]        A#              D#   Gm[/b]
+[b]       E                A    C#m[/b]
 [b]​Divino prêmio, consigo traz, vem[/b]
-[b]     Cm    G#  A#[/b]
+[b]     F#m D E[/b]
 [b]libertar![/b]
 
-    Cm  Gm        Cm           Gm
+    F#m C#m       F#m        C#m
 ​2. Sua palavra, envia, corre veloz
-     Cm
+     F#m
 sua voz
-          Gm     Cm   D#     F
+          C#m    F#m   A      
 ​Da névoa desce o véu, unindo a
-          Gm
+ B        C#m
 terra e o céu
- Cm       F     Cm       Fm
+ F#m      B    F#m       Bm
 ​As nuvens se desmancham, o vento
-Gm       Cm   A# Cm
+C#m      F#m  E F#m
 sopra e avança
 
-[b]          Cm  Fm      Cm   Fm   Cm[/b]
+[b]          F#m Bm      F#m   Bm  F#m[/b]
 [b]​Dizei, gritai aos corações desanimados[/b]
-[b] Fm       Cm            G[/b]
+[b] Bm       F#m         C#[/b]
 [b]​Não tenham medo! criem coragem,[/b]
-[b]           Cm[/b]
+[b]           F#m[/b]
 [b]que Deus já vem![/b]
-[b]               Fm      Cm    Fm[/b]
+[b]               Bm      F#m   Bm[/b]
 [b]​Deus de vocês, ele vem vindo para[/b]
-[b]      Cm[/b]
+[b]   F#m[/b]
 [b]julgar[/b]
-[b]        A#              D#   Gm[/b]
+[b]       E                A    C#m[/b]
 [b]​Divino prêmio, consigo traz, vem[/b]
-[b]     Cm    G#  A#[/b]
+[b]     F#m D E[/b]
 [b]libertar![/b]
 
-    Cm     Gm   Cm          Gm  Cm
+    F#m    C#m  F#m        C#m  F#m
 ​3. Ao povo revelou palavras de  amor
-       Gm     Cm  D#        F    Gm
+       C#m    F#m A        B     C#m
 ​A sua lei nos deu e o mandamento seu
- Cm           F   Cm   Fm    Gm
+ F#m        B     F#m  Bm   C#m
 ​Com ninguém fez assim, amou até o
- Cm  A# Cm
+ F#m E F#m
 fim
 
-[b]          Cm  Fm      Cm   Fm   Cm[/b]
+[b]          F#m Bm      F#m   Bm  F#m[/b]
 [b]​Dizei, gritai aos corações desanimados[/b]
-[b] Fm       Cm            G[/b]
+[b] Bm       F#m         C#[/b]
 [b]​Não tenham medo! criem coragem,[/b]
-[b]           Cm[/b]
+[b]           F#m[/b]
 [b]que Deus já vem![/b]
-[b]               Fm      Cm    Fm[/b]
+[b]               Bm      F#m   Bm[/b]
 [b]​Deus de vocês, ele vem vindo para[/b]
-[b]      Cm[/b]
+[b]   F#m[/b]
 [b]julgar[/b]
-[b]        A#              D#   Gm[/b]
+[b]       E                A    C#m[/b]
 [b]​Divino prêmio, consigo traz, vem[/b]
-[b]     Cm    G#  A#[/b]
+[b]     F#m D E[/b]
 [b]libertar![/b]
 
-    Cm       Gm   Cm
+    F#m     C#m   F#m
 ​4. A virgem mãe será, um filho à
-Gm   Cm
+C#m F#m
 luz dará
-            Gm  Cm  D#      F
+            C#m F#m A       B
 ​Seu nome: Emanuel "conosco Deus do
-Gm
+C#m
 céu”
-Cm       F   Cm     Fm 
+ F#m      B   F#m Bm  
 ​O mal desprezará, o bem
-  Gm   Cm  A# Cm
+  C#m  F#m E F#m
 escolherá
 
-[b]          Cm  Fm      Cm   Fm   Cm[/b]
-[b]​Dizei, gritai aos corações desanimados[/b]
-[b] Fm       Cm            G[/b]
-[b]​Não tenham medo! criem coragem,[/b]
-[b]           Cm[/b]
+[b]          F#m Bm      F#m   Bm  F#m[/b]
+[b]Dizei, gritai aos corações desanimados[/b]
+[b] Bm       F#m         C#[/b]
+[b]Não tenham medo! criem coragem,[/b]
+[b]           F#m[/b]
 [b]que Deus já vem![/b]
-[b]               Fm      Cm    Fm[/b]
-[b]​Deus de vocês, ele vem vindo para[/b]
-[b]      Cm[/b]
+[b]               Bm      F#m   Bm[/b]
+[b]Deus de vocês, ele vem vindo para[/b]
+[b]   F#m[/b]
 [b]julgar[/b]
-[b]        A#              D#   Gm[/b]
-[b]​Divino prêmio, consigo traz, vem[/b]
-[b]     Cm    G#  A#[/b]
+[b]       E                A    C#m[/b]
+[b]Divino prêmio, consigo traz, vem[/b]
+[b]     F#m D E[/b]
 [b]libertar![/b]

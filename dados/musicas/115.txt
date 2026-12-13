@@ -7,7 +7,7 @@ Musicistas:
 YouTube: 
 Partitura: 
 CifraClub: 
-Tonalidade: Em
+Tonalidade: Am
 
 - Senhor, tende piedade:
    Senhor, tende piedade!

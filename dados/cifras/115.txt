@@ -1,18 +1,18 @@
 Formato: cantos-cifra-v1
 Índice: 115
-Tom original: Em
+Tom original: Am
 
- Em         C              D           Em
-Senhor, tende piedade de nós!
-Em         C              D           Em
-Senhor, tende piedade de nós!
+Am      F          G       Am
+Senhor,   tende piedade de nós!
+Am      F          G       Am
+Senhor,   tende piedade de nós!
 
- Em       C              D           Em
-Cristo, tende piedade de nós!
-Em       C              D           Em
-Cristo, tende piedade de nós!
+ C      Dm             G       Am
+Cristo,       tende piedade de nós!
+C       Dm             G       Am
+Cristo,       tende piedade de nós!
 
-Em         C              D           Em
-Senhor, tende piedade de nós!
-Em         C              D           Em
-Senhor, tende piedade de nós!
+Am      F         G       Am
+Senhor,    tende piedade de nós!
+Am      F          G       Am
+Senhor,    tende piedade de nós!
