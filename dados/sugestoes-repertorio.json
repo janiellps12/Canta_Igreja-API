@@ -1035,6 +1035,11 @@
           "tone": "C"
         },
         {
+          "songId": "4358",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "A"
+        },
+        {
           "songId": "2931",
           "moment": "Coleta Fraterna",
           "tone": "C"
@@ -1075,11 +1080,6 @@
           "tone": "D"
         },
         {
-          "songId": "4005",
-          "moment": "Final",
-          "tone": "D"
-        },
-        {
           "songId": "3769",
           "moment": "Final",
           "tone": "D"
@@ -1090,9 +1090,9 @@
         "O Domingo, Paulus"
       ],
       "id": "0933bb2f-6bc7-4ae0-b56c-a2ff50a43d8f",
-      "revision": "1888c0d0-29c9-4e01-8b84-a98255b78374",
+      "revision": "06d7de9b-7d82-4f74-9078-21cd58bb0940",
       "createdAt": "2026-12-11T18:11:47.637Z",
-      "updatedAt": "2026-12-13T16:26:20.250Z",
+      "updatedAt": "2026-12-13T17:50:26.892Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
