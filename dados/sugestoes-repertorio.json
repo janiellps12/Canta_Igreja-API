@@ -888,11 +888,44 @@
           ]
         },
         {
+          "songId": "3111",
+          "moment": "Entrada",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3112",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "A",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "623",
+          "moment": "Coleta Fraterna",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
           "songId": "3205",
-          "moment": "Oferendas",
+          "moment": "Coleta Fraterna",
           "tone": "Dm",
           "sources": [
-            "Igreja em Oração, Edições CNBB"
+            "Igreja em Oração, Edições CNBB",
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3064",
+          "moment": "Oferendas",
+          "tone": "G",
+          "sources": [
+            "O Domingo, Paulus"
           ]
         },
         {
@@ -902,6 +935,54 @@
           "sources": [
             "Igreja em Oração, Edições CNBB"
           ]
+        },
+        {
+          "songId": "3765",
+          "moment": "Comunhão",
+          "tone": "",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3113",
+          "moment": "Comunhão",
+          "tone": "A",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4007",
+          "moment": "Comunhão",
+          "tone": "Fm",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "774",
+          "moment": "Comunhão",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "1884",
+          "moment": "Final",
+          "tone": "G",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "769",
+          "moment": "Final",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
         }
       ],
       "sources": [
@@ -909,9 +990,9 @@
         "O Domingo, Paulus"
       ],
       "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "5e07bdf3-2d92-486b-ba1b-de24f67d00c9",
+      "revision": "67c1b0a7-5cb4-4b95-b812-01b46abc06f6",
       "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-13T22:23:04.612Z",
+      "updatedAt": "2026-12-14T17:24:45.525Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
