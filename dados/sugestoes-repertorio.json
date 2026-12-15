@@ -1199,25 +1199,9 @@
           ]
         },
         {
-          "songId": "3767",
-          "moment": "Coleta Fraterna",
-          "tone": "",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
           "songId": "2916",
           "moment": "Coleta Fraterna",
           "tone": "E",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "2918",
-          "moment": "Coleta Fraterna",
-          "tone": "Gm",
           "sources": [
             "O Domingo, Paulus"
           ]
@@ -1269,9 +1253,9 @@
         "Arquidiocese de Goiânia"
       ],
       "id": "82d4514b-5157-400f-bbd8-756df1b2448c",
-      "revision": "c0075185-8569-4f21-961d-0a3f96bed0d9",
+      "revision": "f0add96d-5154-4365-8b2c-aae6225682b5",
       "createdAt": "2026-12-14T17:32:08.214Z",
-      "updatedAt": "2026-12-15T01:28:12.760Z",
+      "updatedAt": "2026-12-15T10:50:41.828Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
