@@ -1207,6 +1207,11 @@
           ]
         },
         {
+          "songId": "2929",
+          "moment": "Oferendas",
+          "tone": "Em"
+        },
+        {
           "songId": "3949",
           "moment": "Coleta Fraterna",
           "tone": "",
@@ -1218,14 +1223,6 @@
           "songId": "2928",
           "moment": "Comunhão",
           "tone": "C#m",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4002",
-          "moment": "Comunhão",
-          "tone": "D",
           "sources": [
             "O Domingo, Paulus"
           ]
@@ -1253,9 +1250,9 @@
         "Arquidiocese de Goiânia"
       ],
       "id": "82d4514b-5157-400f-bbd8-756df1b2448c",
-      "revision": "f0add96d-5154-4365-8b2c-aae6225682b5",
+      "revision": "ba237d37-a355-4fd9-bd2b-ca3bfcfc0c8c",
       "createdAt": "2026-12-14T17:32:08.214Z",
-      "updatedAt": "2026-12-15T10:50:41.828Z",
+      "updatedAt": "2026-12-15T10:57:47.889Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
