@@ -1067,6 +1067,97 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
+      "name": "Santa Maria, Mãe de Deus, Solenidade",
+      "date": "2027-01-01",
+      "year": "B",
+      "season": "Tempo do Natal",
+      "liturgicalColor": "white",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "3204",
+          "moment": "Entrada",
+          "tone": "C",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4006",
+          "moment": "Entrada",
+          "tone": "D",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3112",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "A",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "623",
+          "moment": "Coleta Fraterna",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3064",
+          "moment": "Oferendas",
+          "tone": "G",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3188",
+          "moment": "Comunhão",
+          "tone": "Gm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "3113",
+          "moment": "Comunhão",
+          "tone": "A",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "1884",
+          "moment": "Final",
+          "tone": "G",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "769",
+          "moment": "Final",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
+      "revision": "c94e5766-6bab-41ac-bf30-b48302575250",
+      "createdAt": "2026-12-11T16:14:38.601Z",
+      "updatedAt": "2026-12-14T22:24:29.207Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
       "name": "Epifania do Senhor",
       "date": "2027-01-03",
       "year": "B",
@@ -1074,14 +1165,6 @@
       "liturgicalColor": "white",
       "status": "draft",
       "items": [
-        {
-          "songId": "2925",
-          "moment": "Entrada",
-          "tone": "D",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
         {
           "songId": "2926",
           "moment": "Entrada",
@@ -1186,100 +1269,9 @@
         "Arquidiocese de Goiânia"
       ],
       "id": "82d4514b-5157-400f-bbd8-756df1b2448c",
-      "revision": "80313200-5a59-4cb6-aace-3be496da6a3a",
+      "revision": "c0075185-8569-4f21-961d-0a3f96bed0d9",
       "createdAt": "2026-12-14T17:32:08.214Z",
-      "updatedAt": "2026-12-14T17:32:08.214Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
-      "name": "Santa Maria, Mãe de Deus, Solenidade",
-      "date": "2027-01-01",
-      "year": "B",
-      "season": "Tempo do Natal",
-      "liturgicalColor": "white",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "3204",
-          "moment": "Entrada",
-          "tone": "C",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4006",
-          "moment": "Entrada",
-          "tone": "D",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3112",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "A",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "623",
-          "moment": "Coleta Fraterna",
-          "tone": "E",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3064",
-          "moment": "Oferendas",
-          "tone": "G",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3188",
-          "moment": "Comunhão",
-          "tone": "Gm",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        },
-        {
-          "songId": "3113",
-          "moment": "Comunhão",
-          "tone": "A",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "1884",
-          "moment": "Final",
-          "tone": "G",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "769",
-          "moment": "Final",
-          "tone": "E",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        }
-      ],
-      "sources": [
-        "Igreja em Oração, Edições CNBB",
-        "O Domingo, Paulus"
-      ],
-      "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "c94e5766-6bab-41ac-bf30-b48302575250",
-      "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-14T22:24:29.207Z",
+      "updatedAt": "2026-12-15T01:28:12.760Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
