@@ -1067,104 +1067,6 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
-      "name": "Epifania do Senhor",
-      "date": "2027-01-03",
-      "year": "B",
-      "season": "Tempo do Natal",
-      "liturgicalColor": "white",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "2926",
-          "moment": "Entrada",
-          "tone": "D",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3766",
-          "moment": "Entrada",
-          "tone": "F",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4003",
-          "moment": "Aspersão",
-          "tone": "Bm",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4366",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "C",
-          "sources": [
-            "Liturgia diária, CNBB",
-            "Arquidiocese de Goiânia"
-          ]
-        },
-        {
-          "songId": "2916",
-          "moment": "Coleta Fraterna",
-          "tone": "E",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "2929",
-          "moment": "Oferendas",
-          "tone": "Em"
-        },
-        {
-          "songId": "3949",
-          "moment": "Coleta Fraterna",
-          "tone": "",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "2928",
-          "moment": "Comunhão",
-          "tone": "C#m",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "2929",
-          "moment": "Comunhão",
-          "tone": "Em",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3118",
-          "moment": "Final",
-          "tone": "E",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        }
-      ],
-      "sources": [
-        "O Domingo, Paulus",
-        "Liturgia diária, CNBB",
-        "Arquidiocese de Goiânia"
-      ],
-      "id": "82d4514b-5157-400f-bbd8-756df1b2448c",
-      "revision": "ba237d37-a355-4fd9-bd2b-ca3bfcfc0c8c",
-      "createdAt": "2026-12-14T17:32:08.214Z",
-      "updatedAt": "2026-12-15T10:57:47.889Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
       "name": "3º Domingo do Tempo Comum",
       "date": "2027-01-24",
       "year": "B",
@@ -1504,6 +1406,109 @@
       "revision": "34d03c43-fcc6-456d-a091-4b3005b0656c",
       "createdAt": "2026-12-11T16:14:38.601Z",
       "updatedAt": "2026-12-16T10:50:44.843Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "Epifania do Senhor",
+      "date": "2027-01-03",
+      "year": "B",
+      "season": "Tempo do Natal",
+      "liturgicalColor": "white",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "3417",
+          "moment": "Refrão Meditativo",
+          "tone": "G"
+        },
+        {
+          "songId": "2926",
+          "moment": "Entrada",
+          "tone": "D",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3766",
+          "moment": "Entrada",
+          "tone": "F",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4003",
+          "moment": "Aspersão",
+          "tone": "Bm",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4366",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "C",
+          "sources": [
+            "Liturgia diária, CNBB",
+            "Arquidiocese de Goiânia"
+          ]
+        },
+        {
+          "songId": "2916",
+          "moment": "Coleta Fraterna",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "2929",
+          "moment": "Oferendas",
+          "tone": "Em"
+        },
+        {
+          "songId": "3949",
+          "moment": "Coleta Fraterna",
+          "tone": "",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "2928",
+          "moment": "Comunhão",
+          "tone": "C#m",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "2929",
+          "moment": "Comunhão",
+          "tone": "Em",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3118",
+          "moment": "Final",
+          "tone": "E",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        }
+      ],
+      "sources": [
+        "O Domingo, Paulus",
+        "Liturgia diária, CNBB",
+        "Arquidiocese de Goiânia"
+      ],
+      "id": "82d4514b-5157-400f-bbd8-756df1b2448c",
+      "revision": "b49d5c89-905b-482a-8b61-c5a989efb196",
+      "createdAt": "2026-12-14T17:32:08.214Z",
+      "updatedAt": "2026-12-16T10:52:46.524Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
