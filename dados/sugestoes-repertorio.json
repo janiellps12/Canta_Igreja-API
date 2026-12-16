@@ -1450,11 +1450,6 @@
           "tone": "A"
         },
         {
-          "songId": "2931",
-          "moment": "Coleta Fraterna",
-          "tone": "C"
-        },
-        {
           "songId": "3949",
           "moment": "Coleta Fraterna",
           "tone": ""
@@ -1501,9 +1496,9 @@
         "O Domingo, Paulus"
       ],
       "id": "0933bb2f-6bc7-4ae0-b56c-a2ff50a43d8f",
-      "revision": "a972fd2f-7727-4df7-ad46-2c0af7bcb909",
+      "revision": "d9af400e-8779-486b-b526-ba642e68c2ae",
       "createdAt": "2026-12-11T18:11:47.637Z",
-      "updatedAt": "2026-12-16T11:10:05.029Z",
+      "updatedAt": "2026-12-16T21:40:30.295Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
