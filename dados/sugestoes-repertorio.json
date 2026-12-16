@@ -1409,7 +1409,7 @@
       "year": "B",
       "season": "Tempo do Natal",
       "liturgicalColor": "white",
-      "status": "draft",
+      "status": "published",
       "items": [
         {
           "songId": "3417",
@@ -1499,9 +1499,9 @@
         "Arquidiocese de Goiânia"
       ],
       "id": "82d4514b-5157-400f-bbd8-756df1b2448c",
-      "revision": "177f5d1d-d739-40aa-9bd7-7262f7e48239",
+      "revision": "27852af6-8305-4730-9dc3-bf5d70adb756",
       "createdAt": "2026-12-14T17:32:08.214Z",
-      "updatedAt": "2026-12-16T22:00:35.010Z",
+      "updatedAt": "2026-12-16T22:00:42.078Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
