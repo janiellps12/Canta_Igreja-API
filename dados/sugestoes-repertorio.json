@@ -864,111 +864,6 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
-      "name": "Batismo do Senhor",
-      "date": "2027-01-10",
-      "year": "B",
-      "season": "Tempo do Natal",
-      "liturgicalColor": "white",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "4354",
-          "moment": "Refrão Meditativo",
-          "tone": "C"
-        },
-        {
-          "songId": "2930",
-          "moment": "Entrada",
-          "tone": "E"
-        },
-        {
-          "songId": "3768",
-          "moment": "Entrada",
-          "tone": "Cm"
-        },
-        {
-          "songId": "3529",
-          "moment": "Aspersão",
-          "tone": "Dm"
-        },
-        {
-          "songId": "2856",
-          "moment": "Aspersão",
-          "tone": ""
-        },
-        {
-          "songId": "4004",
-          "moment": "Salmo Responsorial",
-          "tone": "C"
-        },
-        {
-          "songId": "4358",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "A"
-        },
-        {
-          "songId": "2931",
-          "moment": "Coleta Fraterna",
-          "tone": "C"
-        },
-        {
-          "songId": "3949",
-          "moment": "Coleta Fraterna",
-          "tone": ""
-        },
-        {
-          "songId": "636",
-          "moment": "Coleta Fraterna",
-          "tone": "E"
-        },
-        {
-          "songId": "261",
-          "moment": "Oferendas",
-          "tone": "Dm",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        },
-        {
-          "songId": "2932",
-          "moment": "Comunhão",
-          "tone": "E"
-        },
-        {
-          "songId": "3782",
-          "moment": "Comunhão",
-          "tone": "C"
-        },
-        {
-          "songId": "4361",
-          "moment": "Comunhão",
-          "tone": "F",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        },
-        {
-          "songId": "3376",
-          "moment": "Final",
-          "tone": "D"
-        },
-        {
-          "songId": "3769",
-          "moment": "Final",
-          "tone": "D"
-        }
-      ],
-      "sources": [
-        "Igreja em Oração, Edições CNBB",
-        "O Domingo, Paulus"
-      ],
-      "id": "0933bb2f-6bc7-4ae0-b56c-a2ff50a43d8f",
-      "revision": "106e75a2-42ae-4640-b75b-e0e0acc0ca52",
-      "createdAt": "2026-12-11T18:11:47.637Z",
-      "updatedAt": "2026-12-13T22:25:13.807Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
       "name": "2º Domingo do Tempo Comum",
       "date": "2027-01-17",
       "year": "B",
@@ -1509,6 +1404,106 @@
       "revision": "b49d5c89-905b-482a-8b61-c5a989efb196",
       "createdAt": "2026-12-14T17:32:08.214Z",
       "updatedAt": "2026-12-16T10:52:46.524Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "Batismo do Senhor",
+      "date": "2027-01-10",
+      "year": "B",
+      "season": "Tempo do Natal",
+      "liturgicalColor": "white",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "4354",
+          "moment": "Refrão Meditativo",
+          "tone": "C"
+        },
+        {
+          "songId": "2930",
+          "moment": "Entrada",
+          "tone": "E"
+        },
+        {
+          "songId": "3768",
+          "moment": "Entrada",
+          "tone": "Cm"
+        },
+        {
+          "songId": "3529",
+          "moment": "Aspersão",
+          "tone": "Dm"
+        },
+        {
+          "songId": "2856",
+          "moment": "Aspersão",
+          "tone": ""
+        },
+        {
+          "songId": "4004",
+          "moment": "Salmo Responsorial",
+          "tone": "C"
+        },
+        {
+          "songId": "4358",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "A"
+        },
+        {
+          "songId": "2931",
+          "moment": "Coleta Fraterna",
+          "tone": "C"
+        },
+        {
+          "songId": "3949",
+          "moment": "Coleta Fraterna",
+          "tone": ""
+        },
+        {
+          "songId": "636",
+          "moment": "Coleta Fraterna",
+          "tone": "E"
+        },
+        {
+          "songId": "261",
+          "moment": "Oferendas",
+          "tone": "Dm",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "2932",
+          "moment": "Comunhão",
+          "tone": "E"
+        },
+        {
+          "songId": "4361",
+          "moment": "Comunhão",
+          "tone": "F",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "3376",
+          "moment": "Final",
+          "tone": "D"
+        },
+        {
+          "songId": "3769",
+          "moment": "Final",
+          "tone": "D"
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "0933bb2f-6bc7-4ae0-b56c-a2ff50a43d8f",
+      "revision": "a972fd2f-7727-4df7-ad46-2c0af7bcb909",
+      "createdAt": "2026-12-11T18:11:47.637Z",
+      "updatedAt": "2026-12-16T11:10:05.029Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
