@@ -1409,7 +1409,7 @@
       "year": "B",
       "season": "Tempo do Natal",
       "liturgicalColor": "white",
-      "status": "draft",
+      "status": "published",
       "items": [
         {
           "songId": "3417",
@@ -1499,9 +1499,9 @@
         "O Domingo, Paulus"
       ],
       "id": "c8920ddd-0ade-43e2-965c-14a19c2a52c8",
-      "revision": "0972cc25-875c-46c4-a0a7-09ed1dd18adf",
+      "revision": "486ae91e-907c-495b-bb97-d1a9572c0a65",
       "createdAt": "2026-12-11T16:14:38.601Z",
-      "updatedAt": "2026-12-16T21:55:44.254Z",
+      "updatedAt": "2026-12-16T21:55:52.603Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
