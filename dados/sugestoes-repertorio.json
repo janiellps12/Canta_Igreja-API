@@ -893,134 +893,6 @@
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     },
     {
-      "name": "3º Domingo do Tempo Comum",
-      "date": "2027-01-24",
-      "year": "B",
-      "season": "Tempo Comum",
-      "liturgicalColor": "green",
-      "status": "draft",
-      "items": [
-        {
-          "songId": "4354",
-          "moment": "Refrão Meditativo",
-          "tone": "C",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        },
-        {
-          "songId": "582",
-          "moment": "Entrada",
-          "tone": "E",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4362",
-          "moment": "Entrada",
-          "tone": "",
-          "sources": [
-            "Igreja em Oração, Edições CNBB",
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "790",
-          "moment": "Entrada",
-          "tone": "D",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3917",
-          "moment": "Salmo Responsorial",
-          "tone": "",
-          "sources": [
-            "Igreja em Oração, Edições CNBB",
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4367",
-          "moment": "Aclamação ao Evangelho",
-          "tone": "G",
-          "sources": [
-            "Igreja em Oração, Edições CNBB",
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3797",
-          "moment": "Oferendas",
-          "tone": "",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "261",
-          "moment": "Oferendas",
-          "tone": "Dm",
-          "sources": [
-            "Igreja em Oração, Edições CNBB",
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "636",
-          "moment": "Coleta Fraterna",
-          "tone": "E",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        },
-        {
-          "songId": "4368",
-          "moment": "Comunhão",
-          "tone": "C",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4363",
-          "moment": "Comunhão",
-          "tone": "",
-          "sources": [
-            "Igreja em Oração, Edições CNBB",
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "3776",
-          "moment": "Final",
-          "tone": "",
-          "sources": [
-            "O Domingo, Paulus"
-          ]
-        },
-        {
-          "songId": "4357",
-          "moment": "Final",
-          "tone": "C",
-          "sources": [
-            "Igreja em Oração, Edições CNBB"
-          ]
-        }
-      ],
-      "sources": [
-        "Igreja em Oração, Edições CNBB",
-        "O Domingo, Paulus"
-      ],
-      "id": "cd990c31-9801-45c4-878e-a3db45e24c70",
-      "revision": "8743e1fc-b437-43ae-b6f9-bc73236056f9",
-      "createdAt": "2026-12-15T18:18:23.829Z",
-      "updatedAt": "2026-12-15T18:18:23.829Z",
-      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
-    },
-    {
       "name": "4º Domingo do Tempo Comum",
       "date": "2027-01-31",
       "year": "B",
@@ -1507,6 +1379,109 @@
       "revision": "dac15d26-ff88-4100-8bf7-7eb8bc5caef9",
       "createdAt": "2026-11-18T22:32:04.983Z",
       "updatedAt": "2026-12-16T22:06:21.490Z",
+      "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
+    },
+    {
+      "name": "3º Domingo do Tempo Comum",
+      "date": "2027-01-24",
+      "year": "B",
+      "season": "Tempo Comum",
+      "liturgicalColor": "green",
+      "status": "draft",
+      "items": [
+        {
+          "songId": "4362",
+          "moment": "Entrada",
+          "tone": "",
+          "sources": [
+            "Igreja em Oração, Edições CNBB",
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "790",
+          "moment": "Entrada",
+          "tone": "D",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3917",
+          "moment": "Salmo Responsorial",
+          "tone": "",
+          "sources": [
+            "Igreja em Oração, Edições CNBB",
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4367",
+          "moment": "Aclamação ao Evangelho",
+          "tone": "G",
+          "sources": [
+            "Igreja em Oração, Edições CNBB",
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3797",
+          "moment": "Oferendas",
+          "tone": "",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "636",
+          "moment": "Coleta Fraterna",
+          "tone": "E",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        },
+        {
+          "songId": "4368",
+          "moment": "Comunhão",
+          "tone": "C",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4363",
+          "moment": "Comunhão",
+          "tone": "",
+          "sources": [
+            "Igreja em Oração, Edições CNBB",
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "3776",
+          "moment": "Final",
+          "tone": "",
+          "sources": [
+            "O Domingo, Paulus"
+          ]
+        },
+        {
+          "songId": "4357",
+          "moment": "Final",
+          "tone": "C",
+          "sources": [
+            "Igreja em Oração, Edições CNBB"
+          ]
+        }
+      ],
+      "sources": [
+        "Igreja em Oração, Edições CNBB",
+        "O Domingo, Paulus"
+      ],
+      "id": "cd990c31-9801-45c4-878e-a3db45e24c70",
+      "revision": "45c25be9-94f0-4510-9ca0-c2bc7bb4dee5",
+      "createdAt": "2026-12-15T18:18:23.829Z",
+      "updatedAt": "2026-12-17T10:49:38.483Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
