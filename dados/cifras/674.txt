@@ -1,40 +1,40 @@
 Formato: cantos-cifra-v1
 Índice: 674
-Tom original: D
+Tom original: G
 
-  D
+  G
 Quando teu pai revelou o segredo a
-F#m   G
+B    C
 Maria que, pela força do Espírito,
-     D       Em7             A7
+     G       Am7             D7
 Conceberia, a ti Jesus, ela não
-                 D  A/C# Bm7
+                 G  D/F# Em7
 hesitou logo em responder:
- G                     E7
+ C                     A7
 Faça-se em mim, pobre serva o a que
-          A7
+          D7
 Deus aprouver.
-D
+G
 Hoje imitando a Maria que é imagem
-    F#m    G
+    B     C
 da igreja, nossa família
-                         D     G
+                         G     C
 Outra vez te recebe e deseja, cheia
-          A7
+          D7
 de fé, de esperança e de amor
-      D A/C# Bm7      G
+      G D/F# Em7      C
 Dizer sim a Deus. Eis aqui os teus
-     A   D
+     D   G
 servos senhor!
 
 
-      Bm       F#m7            G
-Que a graça de Deus, cresça em nós sem
- D
-cessar!
- G            F#m           Bm
-E de ti nosso pai venha o Espírito
-     A7    D
-Santo de amor,
-    Bm        A7             D
-pra gerar e formar Cristo em nós.
+[b]      Em       B             C[/b]
+[b]Que a graça de Deus, cresça em nós sem[/b]
+[b] G[/b]
+[b]cessar![/b]
+[b] C            B            Em[/b]
+[b]E de ti nosso pai venha o Espírito[/b]
+[b]     D7    G[/b]
+[b]Santo de amor,[/b]
+[b]    Em        D7             G[/b]
+[b]pra gerar e formar Cristo em nós.[/b]

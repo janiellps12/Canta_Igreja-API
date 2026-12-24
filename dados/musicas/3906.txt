@@ -4,10 +4,10 @@ Rótulos: Salmo Responsorial
 Compositores: 
 Letristas: Sl 127(128),1-2.3.4-5 (R. 1a)
 Musicistas: 
-YouTube: 
+YouTube: https://www.youtube.com/watch?v=YzdNS8wFqLA
 Partitura: 
 CifraClub: 
-Tonalidade: 
+Tonalidade: F
 
 `R.` **Felizes os que temem o Senhor e trilham seus caminhos!**
 
