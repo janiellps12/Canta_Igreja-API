@@ -2,8 +2,8 @@ Formato: cantos-cifra-v1
 Índice: 4258
 Tom original: G
 
-F    C/E  D4
-F    C/E  G
+G    D/F# E4
+G    D/F# A
 
 [b]G9                D/F#[/b]
 [b]Glória a Deus nas alturas[/b]
@@ -49,5 +49,5 @@ Com o Espírito Santo na glória de Deus Pa..aai
 
 A    E/G#       D9   A/C#  G9    D/F#   Esus
 Amém! A    mém! Aaa..aaa...aaa...aaa....mém!
-E    B/D#       A9   E/G#  D9   A/C#   E9
-Amém! A....mém! Aaa..aaa...aaa...aaa....mém!
+A    E/G#       D9    E     A   
+Amém! A    mém! Aaa..aaa....mém!

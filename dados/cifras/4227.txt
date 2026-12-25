@@ -4,7 +4,7 @@ Tom original: D
 
 D        A              Bm
 No templo santo, a te ofertar
-         G                A
+         G                D
 Um dom sublime, ó Deus de amor
     G      G#º F#m   B7
 Teu filho infante a nos salvar
@@ -24,7 +24,7 @@ Da vida escrava, libertador!
 
 D       A           Bm
 Repica o sino lá em belém
-        G             A
+        G             D
 E gente simples vem adorar
     G     G#º F#m     B7
 É o Deus menino, salvar-nos vem
@@ -44,7 +44,7 @@ Do mal, da morte, vem nos livrar
 
 D     A               Bm
 Mãe oferente, mãe tão feliz
-         G            A
+         G            D
 Que tudo guarda no coração
  G        G#º F#m   B7
 Assim, por todos o céu bendiz
