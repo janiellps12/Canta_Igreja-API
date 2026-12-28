@@ -1,35 +1,35 @@
 Formato: cantos-cifra-v1
 Índice: 3906
-Tom original: F
+Tom original: D
 
-[b]F              D7        Gm[/b]
+[b]D              B7        Em[/b]
 [b]Felizes os que temem o Senhor[/b]
-[b]   C      C7     F[/b]
+[b]   A      A7     D[/b]
 [b]e trilham seus caminhos![/b]
 
-     F                       C
+     D                       A
 1. Feliz és tu, se temes o Senhor
-C7                F 
+A7                D 
 e trilhas seus caminhos!
-F7                                A#
+D7                                G
 Do trabalho de tuas mãos hás de viver,
-C7                    F
+A7                    D
 serás feliz, tudo irá bem!
 
-     F                              C
+     D                              A
 2. A tua esposa é uma videira bem fecunda
-CF                 F 
+A7                 D 
 no coração da tua casa;
-F7                                A#
+D7                                G
 Os teus filhos são rebentos de oliveira
-C7              F 
+A7              D 
 ao redor de tua mesa.
 
-     F                        C
+     D                        A
 3. Será assim abençoado todo homem
-C7           F
+A7           D
 que teme o Senhor.
-F7                      A# 
+D7                      G  
 O Senhor te abençoe de Sião,
-C7               F
+A7               D
 cada dia de tua vida.
