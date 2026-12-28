@@ -1386,7 +1386,7 @@
       "year": "B",
       "season": "Tempo Comum",
       "liturgicalColor": "green",
-      "status": "draft",
+      "status": "published",
       "items": [
         {
           "songId": "2908",
@@ -1453,9 +1453,9 @@
         "O Domingo, Paulus"
       ],
       "id": "129bd7c5-68f6-4f3c-8394-10945631a10d",
-      "revision": "a7fd6e46-862e-46fa-b552-baaa88ae8f8b",
+      "revision": "e85b1726-42ec-4670-9843-438b57a666c0",
       "createdAt": "2026-12-11T19:11:07.110Z",
-      "updatedAt": "2026-12-28T21:48:20.981Z",
+      "updatedAt": "2026-12-28T21:57:43.335Z",
       "updatedBy": "bc028468-84dd-4d22-8df5-a5bbdfb883fd"
     }
   ]
