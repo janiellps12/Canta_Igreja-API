@@ -1,37 +1,35 @@
 Formato: cantos-cifra-v1
 Índice: 1831
-Tom original: D
+Tom original: G
 
 
-D9/F#  A/C#
-Vem, senhor Jesus
-  Bm            Bm7      F#m
+G9/B          D/F#
+Vem, Senhor Jesus
+  Em            Em7           Bm
 O coração já bate forte ao te ver
-      G               D9/F#
+      C               G9/B
 A tua graça hoje quero receber
-      G9             A
+      C9             D
 Sem a benção do Senhor não sei viver
 
-[Verso]
-D9/F#  A/C#
-Vem, senhor Jesus
-        Bm        Bm7       F#m
+G9/B          D/F#
+Vem, Senhor Jesus
+        Em            Em7          Bm
 Olhar o povo ao teu redor me faz lembrar
-  G                          D9/F#
+        C                        G9/B
 A multidão lá no caminho a te esperar
-      Em7
+      Am7
 Vem ó Santo de Israel
-A9          A4  A
+  D9          C       D
 Passar também neste lugar
 
-[Refrão]
-    D9/F#   A/C#
-É o Rei! à nossa frente está!
-  F#m       Bm
-É feliz quem o adorar
-  D9/F#     A/C#
-É Jesus, o nosso Mestre,e Rei
-    F#m                   Bm     Bm7
-Bem aqui, tão perto se deixa encontrar
-          G      D9/F# Em7   A4 A D9/F#
-Diante do Rei dos reis todo joelho se do__brará
+[b]    Em            D[/b]
+[b]É o Rei! à nossa frente está![/b]
+[b]  Bm              Em[/b]
+[b]É feliz quem o adorar[/b]
+[b]     C           G[/b]
+[b]É Jesus, o nosso Mestre,e Rei[/b]
+[b]    Bm                    Em     Em7[/b]
+[b]Bem aqui, tão perto se deixa encontrar[/b]
+[b]          C      G9/B  Am7   D4       D      G9/B[/b]
+[b]Diante do Rei dos reis todo joelho se do__brará[/b]
