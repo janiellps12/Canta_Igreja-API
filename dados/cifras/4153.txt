@@ -1,63 +1,72 @@
 Formato: cantos-cifra-v1
 Índice: 4153
-Tom original: Dm
+Tom original: D
 
-[Intro]
-Dm7  C    F    C    Dm7  C    Bb
-Dm7             C         F
-Minha alma tem sede       de Ti oh
-          C   Dm7       C       Bb
-meu Deus,     Minha alma suspira por Ti
-Dm7             C         F
-Minha alma tem sede       de Ti oh
-          C   Dm7       C       Bb
-meu Deus,     Minha alma suspira por Ti
-         Dm7        C
+Intro
+Bm7  A    D    A    Bm7  A    G
+
+D                      G
+Minha alma tem sede de Ti oh
+          Bm7           A        G
+meu Deus, Minha alma suspira por Ti
+D                      G
+Minha alma tem sede de Ti oh
+          Bm7            A       G
+meu Deus, Minha alma suspira por Ti
+
+         D              A
 Sopra em nós, sopra em nós, somos
-   Bb
+     G
 Teus filhos oh Pai
-            C
+            A
 Estamos reunidos em Teu Nome
-         Dm7        C
+         D              A
 Sopra em nós, sopra em nós, somos
-   Bb
+      G
 Teus filhos oh Pai
-            C
+            A
 Estamos reunidos em Teu Nome
-F             C             Dm7
+
+D             A                Bm7
 Oh Vento Impetuoso vem nesse lugar
-                     Bb
-, fortalece o que é fraco com Teu Poder
-F                    C
-Rasgue o céu oh meu Pai, sopra hoje
- Dm7             Bb    C
-aqui, Vem Espirito Santo   Vem!
-Dm7  C    F   C   Dm7
-Ô.....  Ô  Ô  Ô    Ô     Ô
-C     Bb
-Ô   Ô Ô Ô
-         Dm7        C
-Sopra em nós, sopra em nós, somos
-   Bb
-Teus filhos oh Pai
-            C
-Estamos reunidos em Teu Nome
-F                      C    Dm7
-Oh Vento Impetuoso vem nesse lugar,
-                    Bb
+                   G              D
 fortalece o que é fraco com Teu Poder
-F                    C
+                     A
 Rasgue o céu oh meu Pai, sopra hoje
- Dm7             Bb
-aqui, Vem Espirito Santo
-F             C             Dm7
-Oh Vento Impetuoso vem nesse lugar
-                     Bb
-, fortalece o que é fraco com Teu Poder
-F                    C
-Rasgue o céu oh meu Pai, sopra hoje
- Dm7             Bb    C
+ Bm7               G       A
 aqui, Vem Espirito Santo   Vem!
-Dm7  C    F    C    Dm7  C    Bb
-Dm7  C  F  C  Dm7 C      Bb
+
+Bm7  A    D   A   Bm7
+Ô.....  Ô  Ô  Ô    Ô     Ô
+A     G
+Ô   Ô Ô Ô
+
+         Bm7           A
+Sopra em nós, sopra em nós, somos
+      G
+Teus filhos oh Pai
+            A
+Estamos reunidos em Teu Nome
+
+D              A               Bm7
+Oh Vento Impetuoso vem nesse lugar,
+                  G               D
+fortalece o que é fraco com Teu Poder
+                    A
+Rasgue o céu oh meu Pai, sopra hoje
+ Bm7               G
+aqui, Vem Espirito Santo
+
+D             A                Bm7
+Oh Vento Impetuoso vem nesse lugar
+                  G               D
+fortalece o que é fraco com Teu Poder
+                    A
+Rasgue o céu oh meu Pai, sopra hoje
+ Bm7               G       A
+aqui, Vem Espirito Santo   Vem!
+
+Bm7  A    D    A    Bm7  A    G
+
+Bm7  A  D  A  Bm7 A      G
 Sopra   em nós,      so...pra  em  nós
