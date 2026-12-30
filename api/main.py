@@ -11,6 +11,7 @@ from pydantic import ValidationError
 from sentry_sdk.integrations.flask import FlaskIntegration
 from werkzeug.exceptions import HTTPException
 
+from api.catalog_search import search_catalog
 from api.catalog_dates import ADDED_AT
 from api.devotions_content import DEVOTIONS
 from api.configuration import Configuration
@@ -82,9 +83,18 @@ def obter_catalogo():
     except (OSError, ValueError):
         app.logger.exception("Não foi possível carregar o catálogo")
         return jsonify({"error": "Catálogo indisponível. Consulte os logs da função."}), 503
+    online = request.args.get("online") == "1"
+    if online:
+        query = request.args.get("q", "")
+        filters = {key: request.args.get(key, "") for key in ("moment", "season", "other")}
+        song_id = request.args.get("id")
+        if len(query) > 500 or any(len(value) > 200 for value in filters.values()) or (song_id and len(song_id) > 100):
+            return jsonify({"error": "Consulta muito longa"}), 400
+        musicas = search_catalog(musicas, query, filters, song_id)
     inicio = (pagina - 1) * tamanho
     return jsonify({
         "songs": musicas[inicio:inicio + tamanho],
+        "online": online,
         "total": len(musicas),
         "page": pagina,
         "per_page": tamanho,
