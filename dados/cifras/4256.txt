@@ -1,35 +1,35 @@
 Formato: cantos-cifra-v1
 Índice: 4256
-Tom original: D
+Tom original: A
 
- D    A/C# Bm  Bm/A G
-​Santo, santo, santo,     Senhor,
-Em       A4
+ A      E      F#m  F#   D
+​Santo, santo, santo,   Senhor,
+Bm       E4
 Deus do Universo!
- D       A/C#  Bm Bm/A G
+ A        E       F#m     F#
 ​O céu e a terra proclamam,
-   Em     A4 D/F#
+   Bm     D        E4
 proclamam a vossa glória.
 
-[b] G        A/G    F#m B7/D#[/b]
+[b] D        E/D       C#m F#7[/b]
 [b]​Hosana, Hosana nas alturas![/b]
-[b] Em       A7    Am7 D7[/b]
+[b] Bm       E7     Em7  A7[/b]
 [b]​Hosana, Hosana nas alturas![/b]
-[b] G       A/G     F#m B7/D#[/b]
+[b] D       E/D        C#m F#7[/b]
 [b]​Hosana, Hosana nas alturas![/b]
-[b] Em A   D[/b]
+[b] Bm   E   A[/b]
 [b]​Ho..saaa..na![/b]
 
- C/D             D9   C/E
-​Bendito aquele que vem em nome do
-      A4   D/F#
-Senhor!
+ G/A             A9
+​Bendito aquele que vem
+   G/B  A9    E4
+em nome do Senhor
 
-[b] G        A/G    F#m B7/D#[/b]
+[b] D        E/D       C#m F#7[/b]
 [b]​Hosana, Hosana nas alturas![/b]
-[b] Em       A7    Am7 D7[/b]
+[b] Bm       E7     Em7  A7[/b]
 [b]​Hosana, Hosana nas alturas![/b]
-[b] G       A/G     F#m B7/D#[/b]
+[b] D       E/D        C#m F#7[/b]
 [b]​Hosana, Hosana nas alturas![/b]
-[b] Em A   D[/b]
+[b] Bm   E   A[/b]
 [b]​Ho..saaa..na![/b]

@@ -7,7 +7,7 @@ Musicistas:
 YouTube: https://www.youtube.com/watch?v=Hb3uHelmKs8
 Partitura: 
 CifraClub: 
-Tonalidade: D
+Tonalidade: A
 
 Santo, santo, santo,
 Senhor Deus do Universo!

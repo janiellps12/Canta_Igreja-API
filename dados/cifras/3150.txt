@@ -1,42 +1,48 @@
 Formato: cantos-cifra-v1
 Índice: 3150
-Tom original: C
+Tom original: G
 
-[Verso]
-   C        G7            Am
-É grande o Senhor, é o nosso Deus!
-   E7         F      Dm  D7 G
+  G          D7                Em
+1.É grande o Senhor, é o nosso Deus!
+   B7         C      Am    A7  D
 Atento aos corações buscou em Nazaré
-             C                 F
+             G      G7          C    Cm
 Dentre os humildes, Maria foi eleita
-       C        G7        C
+       G        D7        G      G7
 Vinde todos celebrar tamanha fé!
- F F#º            C
-Fez   em mim grandes coisas
-A7             Dm  G
-De um jeito bem novo que acolher,
-       Cº C
-que integra
- F F#º          C
-Fez   visita ao seu povo
-A7          Dm    G7       C
-Falou e cumpriu a minh´alma se alegra
-    C        G7            Am
-Fiel e compassivo é o nosso Deus!
-   E7         F      Dm  D7 G
+
+ C  Cm            G
+[b]Fez   em mim grandes coisas[/b]
+E7              Am    D                  G  G7
+[b]De um jeito bem novo que acolher, que integra[/b]
+ C  Cm              G
+[b]Fez   visita ao seu povo[/b]
+E7          Am       D7         G       D7
+[b]Falou e cumpriu a minh´alma se alegra[/b]
+
+  G           D7              Em
+2.Fiel e compassivo é o nosso Deus!
+   B7         C      Am    A7     D   D7
 Atento a toda dor, conosco vem morar
-             C                 F
-Dispensa orgulho e poder, nutre os
-famintos
-           C        G7        C
+             G     Gm                 C   Cm
+Dispensa orgulho e poder,.nutre os famintos
+        G             D7        G      G7
 Vinde, pois, toda esperança celebrar
-    C        G7            Am
-Coragem que anima é o nosso Deus!
-   E7         F      Dm
-Atento ao novo reino, ouviu nosso
-D7 G
-clamor
-             C                 F
+
+ C  Cm            G
+[b]Fez   em mim grandes coisas[/b]
+E7              Am    D                  G  G7
+[b]De um jeito bem novo que acolher, que integra[/b]
+ C  Cm              G
+[b]Fez   visita ao seu povo[/b]
+E7          Am       D7         G       D7
+[b]Falou e cumpriu a minh´alma se alegra[/b]
+
+  G            D7            Em
+3.Coragem que anima é o nosso Deus!
+   B7           C      Am   A7     D     D7
+Atento ao novo reino, ouviu nosso clamor
+             G       Gm          C      Cm
 Trouxe o perdão, reanimou os humilhados
-        C        G7        C
+        G        D7              G    G7
 Vinde todos celebrar seu grande amor!

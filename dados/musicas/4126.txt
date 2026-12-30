@@ -7,7 +7,7 @@ Musicistas:
 YouTube: https://www.youtube.com/watch?v=JtOQu5fubnE
 Partitura: 
 CifraClub: 
-Tonalidade: 
+Tonalidade: D
 
 Em cada passo, em cada prece,
 no menor gesto lá estará.
